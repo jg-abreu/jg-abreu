@@ -25,7 +25,7 @@ I build back-end systems with Java and Spring Boot. I start from the problem and
 | [Tutoring Management System](https://github.com/jg-abreu/tutoring-management-system) | Academic tutoring platform: admin-approved tutors, sessions with limited seats and an automatic waitlist | Spring Security + JWT, 182 automated tests, React client |
 | [joaoabreu.dev](https://github.com/jg-abreu/portfolio) | My portfolio: an Astro site with its own Spring Boot API | GitHub sign-in (OAuth2), AI assistant, Flyway, Testcontainers, 2 instances behind nginx with failover, the live card above |
 | Hallo Pflege *(private)* | Digital store for nursing study materials, with a CMS the CEO edits on her own | Next.js, Payload CMS, Cloudflare Workers + D1 + R2 |
-| [Algorithms and Data Structures](https://github.com/jg-abreu/algorithms-and-data-structures) | My daily algorithms practice | LeetCode solutions, synced on every submission |
+| [Algorithms and Data Structures](https://github.com/jg-abreu/algorithms-and-data-structures) | My algorithm practice journal | Accepted Java and Python submissions from LeetCode and NeetCode, with progress by platform |
 
 ## Live
 
