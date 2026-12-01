@@ -14,7 +14,7 @@ I build back-end systems with Java and Spring Boot. I start from the problem and
 
 ## About
 
-- **CTO & Software Engineer at Hallo Pflege.** I'm the only developer of a nursing-education brand's digital store (PT/DE/EN) and own every technical decision, from architecture to cost.
+- **Volunteer software developer at Hallo Pflege.** I'm the only developer of a nursing-education brand's digital store (PT/DE/EN), reporting directly to the CEO and owning every technical decision, from architecture to cost.
 - **Back-end first:** Java 21, Spring Boot, Spring Security, JPA/Hibernate and PostgreSQL, tested with JUnit 5, Mockito and Testcontainers.
 - **Shipping, not just studying:** two of my projects run in production on my own server (Docker, nginx, Cloudflare).
 
