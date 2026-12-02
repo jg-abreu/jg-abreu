@@ -1,10 +1,12 @@
 <a href="https://joaoabreu.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-    <img alt="João Abreu — Back-end Developer" src="./assets/banner-dark.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="João Abreu — Computer Science at UVA, back-end developer (Java, Spring Boot, PostgreSQL)" src="./assets/banner-dark.svg" width="100%">
   </picture>
 </a>
+
+<br>
 
 Computer Science student at **Universidade Veiga de Almeida** in Rio de Janeiro, Brazil, focused on **back-end development** with Java and Spring Boot.
 
