@@ -8,58 +8,70 @@
 
 <br>
 
-Computer Science student at **Universidade Veiga de Almeida** in Rio de Janeiro, Brazil, focused on **back-end development** with Java and Spring Boot.
+### About
 
-I start from the problem and the domain model, write the spec, then the code and the tests. Two of my projects run in production on my own server, with Docker, nginx and Cloudflare.
+- **Computer Science student at UVA** in Rio de Janeiro, Brazil, focused on back-end with Java and Spring Boot. 🔎 **Open to back-end internships:** [let's talk](https://joaoabreu.dev/en/contact/).
+- **Only developer of Hallo Pflege's digital store** (PT/DE/EN), as a volunteer: I report directly to the CEO and own every technical decision, from architecture to cost.
+- **2 projects in production** on my own server (Docker, nginx, Cloudflare): one with **182 automated tests**, the other running **2 API instances behind nginx with failover**.
+- **Building with AI every day:** Claude Code and Codex in my workflow, **Claude plugins** that other people install, and an **LLM assistant** in my portfolio's back end.
 
-**Now:** volunteer software developer at Hallo Pflege, where I'm the only developer of a nursing-education brand's digital store (PT/DE/EN), shipping phase 1. I'm also preparing for GitHub Foundations (GH-900, December 2026) and solving one LeetCode problem a day.
+### Building with AI
 
-🔎 **Open to back-end internships.** [Let's talk](https://joaoabreu.dev/en/contact/)
+| Project | What it does | AI in it |
+|---|---|---|
+| [**professor-ingles**](https://github.com/jg-abreu/professor-ingles) | Claude plugin that works as a private English teacher for Brazilians, with lessons by text or voice and progress saved between conversations. | Claude plugin and skills, voice mode |
+| [**mentor-carreira-dev**](https://github.com/jg-abreu/mentor-carreira-dev) | Claude plugin that mentors junior devs in Brazil toward their first job, with mock interviews by text or voice and a career plan saved between conversations. | Claude plugin and skills, voice mode |
+| [**Ask about João**](https://github.com/jg-abreu/portfolio) | Assistant on my portfolio that answers visitors' questions about me in Portuguese or English, using only an approved knowledge base. | Gemini API behind my Spring Boot API, with request limits |
+| [**agent-skills**](https://github.com/jg-abreu/agent-skills) | PowerShell installer and guide for the 64 agent skills I use with Claude Code and Codex on Windows. | Claude Code, Codex, agent skills |
 
-<br>
+### Products in production
 
-### Tools
+- **Hallo Pflege** *(private)*: digital store (PT/DE/EN) for a nursing-education brand's study materials, with a CMS the CEO edits on her own. I'm the only developer, and phase 1 is rolling out. Next.js, Payload CMS, Cloudflare Workers, D1, R2.
+- [**Tutoring Management System**](https://github.com/jg-abreu/tutoring-management-system): academic tutoring platform with admin-approved tutors, sessions with limited seats and an automatic waitlist, covered by 182 automated tests. Java 21, Spring Boot, Spring Security + JWT, PostgreSQL, React. [Live](https://tutoring.joaoabreu.dev)
+- [**joaoabreu.dev**](https://github.com/jg-abreu/portfolio): my bilingual portfolio, an Astro site with its own Spring Boot API: GitHub sign-in (OAuth2), the AI assistant and 2 instances behind nginx with failover. [Live](https://joaoabreu.dev)
 
-<table>
-  <tr><td><b>Languages</b></td><td>Java 21 &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; Python</td></tr>
-  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Security &nbsp;/&nbsp; JPA/Hibernate &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT &nbsp;/&nbsp; OAuth2</td></tr>
-  <tr><td><b>Databases</b></td><td>PostgreSQL &nbsp;/&nbsp; Flyway</td></tr>
-  <tr><td><b>Testing</b></td><td>JUnit 5 &nbsp;/&nbsp; Mockito &nbsp;/&nbsp; Testcontainers</td></tr>
-  <tr><td><b>Infra</b></td><td>Docker &nbsp;/&nbsp; nginx &nbsp;/&nbsp; Linux &nbsp;/&nbsp; AWS Lightsail &nbsp;/&nbsp; Cloudflare &nbsp;/&nbsp; GitHub Actions</td></tr>
-  <tr><td><b>Front-end (basic)</b></td><td>React &nbsp;/&nbsp; Next.js</td></tr>
-  <tr><td><b>Tools</b></td><td>Maven &nbsp;/&nbsp; Git &nbsp;/&nbsp; GitHub</td></tr>
-</table>
+### Tech Stack
 
-<br>
+**AI**
 
-### Selected work
+![Claude Code](https://img.shields.io/badge/Claude_Code-2d333b?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-2d333b?style=flat-square)
+![Claude API](https://img.shields.io/badge/Claude_API-2d333b?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-2d333b?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude plugins and agent skills](https://img.shields.io/badge/Claude_plugins_and_agent_skills-2d333b?style=flat-square)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jg-abreu/tutoring-management-system"><b>Tutoring Management System</b></a> · <a href="https://tutoring.joaoabreu.dev">live</a><br>
-      <sub>Academic tutoring platform: admin-approved tutors, sessions with limited seats and an automatic waitlist. 182 automated tests and a React client.</sub><br><br>
-      <code>Java</code> <code>Spring Boot</code> <code>Spring Security</code> <code>JWT</code> <code>React</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jg-abreu/portfolio"><b>joaoabreu.dev</b></a> · <a href="https://joaoabreu.dev">live</a><br>
-      <sub>My portfolio: an Astro site with its own Spring Boot API, GitHub sign-in, an AI assistant and 2 instances behind nginx with failover.</sub><br><br>
-      <code>Astro</code> <code>Spring Boot</code> <code>OAuth2</code> <code>Flyway</code> <code>Testcontainers</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Hallo Pflege</b> <sub>(private)</sub><br>
-      <sub>Digital store for nursing study materials, with a CMS the CEO edits on her own.</sub><br><br>
-      <code>Next.js</code> <code>Payload CMS</code> <code>Cloudflare Workers</code> <code>D1</code> <code>R2</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/jg-abreu/algorithms-and-data-structures"><b>Algorithms and Data Structures</b></a><br>
-      <sub>My algorithm practice journal: accepted Java and Python submissions from LeetCode and NeetCode, with progress by platform.</sub><br><br>
-      <code>Java</code> <code>Python</code>
-    </td>
-  </tr>
-</table>
+**Back-end**
+
+![Java 21](https://img.shields.io/badge/Java_21-2d333b?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-2d333b?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-2d333b?style=flat-square&logo=springsecurity&logoColor=white)
+![JPA/Hibernate](https://img.shields.io/badge/JPA%2FHibernate-2d333b?style=flat-square&logo=hibernate&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2d333b?style=flat-square&logo=postgresql&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-2d333b?style=flat-square&logo=flyway&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-2d333b?style=flat-square&logo=apachemaven&logoColor=white)
+
+**Testing**
+
+![JUnit 5](https://img.shields.io/badge/JUnit_5-2d333b?style=flat-square&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-2d333b?style=flat-square)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-2d333b?style=flat-square)
+
+**Infra**
+
+![Docker](https://img.shields.io/badge/Docker-2d333b?style=flat-square&logo=docker&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-2d333b?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-2d333b?style=flat-square&logo=linux&logoColor=white)
+![AWS Lightsail](https://img.shields.io/badge/AWS_Lightsail-2d333b?style=flat-square)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-2d333b?style=flat-square&logo=cloudflare&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2d333b?style=flat-square&logo=githubactions&logoColor=white)
+
+**Front-end (basic) and others**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-2d333b?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-2d333b?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-2d333b?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2d333b?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2d333b?style=flat-square&logo=git&logoColor=white)
 
 <br>
 
