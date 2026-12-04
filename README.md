@@ -19,7 +19,7 @@
 
 | Project | What it does | AI in it |
 |---|---|---|
-| [**professor-ingles**](https://github.com/jg-abreu/professor-ingles) | Claude plugin that works as a private English teacher for Brazilians, with lessons by text or voice and progress saved between conversations. | Claude plugin and skills, voice mode |
+| [**metodo-dos-poliglotas**](https://github.com/jg-abreu/metodo-dos-poliglotas) | Claude plugin that helps Brazilians learn English the way polyglots do: it recommends shows, videos and podcasts at their level, tracks hours of exposure, runs roleplay and shadowing by text or voice, and saves progress between conversations. | Claude plugin and skills, voice mode |
 | [**mentor-carreira-dev**](https://github.com/jg-abreu/mentor-carreira-dev) | Claude plugin that mentors junior devs in Brazil toward their first job, with mock interviews by text or voice and a career plan saved between conversations. | Claude plugin and skills, voice mode |
 | [**Ask about João**](https://github.com/jg-abreu/portfolio) | Assistant on my portfolio that answers visitors' questions about me in Portuguese or English, using only an approved knowledge base. | Gemini API behind my Spring Boot API, with request limits |
 | [**agent-skills**](https://github.com/jg-abreu/agent-skills) | PowerShell installer and guide for the 64 agent skills I use with Claude Code and Codex on Windows. | Claude Code, Codex, agent skills |
