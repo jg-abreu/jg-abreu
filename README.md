@@ -1,9 +1,5 @@
 <a href="https://joaoabreu.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-    <img alt="João Abreu. I build back-end systems and write about what breaks. Java, Spring Boot, open to internships." src="./assets/banner-dark.png" width="100%">
-  </picture>
+  <img alt="João Abreu. Back-end, Java, Spring Boot." src="./assets/profile-banner.png" width="100%">
 </a>
 
 Computer Science student at Universidade Veiga de Almeida (UVA), in Rio de Janeiro. I build back-end systems with Java and Spring Boot, put them online on my own server and write about the bugs I fix.
