@@ -11,7 +11,7 @@ Computer Science student at Universidade Veiga de Almeida (UVA), in Rio de Janei
 - [**Tutoring Management System**](https://github.com/jg-abreu/tutoring-management-system): REST API for academic tutoring, with admin-approved tutors, sessions with limited seats and an automatic waitlist. Covered by 182 automated tests. Java 21, Spring Boot, Spring Security with JWT, PostgreSQL, React. [Live](https://tutoring.joaoabreu.dev)
 - [**joaoabreu.dev**](https://github.com/jg-abreu/portfolio): my bilingual portfolio. An Astro site with its own Spring Boot API: GitHub sign-in (OAuth2), an AI assistant and 2 instances behind nginx with failover. [Live](https://joaoabreu.dev)
 - [**Patterns**](https://github.com/jg-abreu/patterns): design patterns and system design explained step by step, with animations and code from my own projects. TypeScript. [Live](https://patterns.joaoabreu.dev)
-- [**Auditoria Noturna**](https://github.com/jg-abreu/christmas-hackathon-2026): night safety audits that turn into requests for the city. Built for the Papo de Dev RJ Christmas Hackathon 2026. Laravel. [Live](https://auditoria.joaoabreu.dev)
+- [**Auditoria Noturna**](https://github.com/jg-abreu/christmas-hackathon-2026): night safety audits that turn into requests for the city. **2nd place** at the Papo de Dev RJ Christmas Hackathon 2026. Laravel. [Live](https://auditoria.joaoabreu.dev)
 
 ### Other work
 
